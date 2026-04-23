@@ -204,7 +204,7 @@ npx hardhat coverage
 ## Project Structure
 
 ```
-decentralized-crowdfunding/
+Crowdfunding-Dapp/
 ├── contracts/
 │   └── Crowdfunding.sol        # CrowdfundingFactory + Campaign contracts
 ├── scripts/
